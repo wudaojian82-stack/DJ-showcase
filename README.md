@@ -18,7 +18,7 @@ Turn real product screenshots—websites, matte dark desktop workbenches, native
 
 ## Showcase — 5 Themes & 11 Built-in Layouts
 
-Every card below was rendered locally by `oil-showcase` from real **Oil Studio** and **Oil UI** captures across all 11 layouts and all 5 pure-code themes (`warm-paper`, `dark-studio`, `cool-gallery`, `wallpaper-stage`, `blueprint-grid`). Detail-reading layouts stay strictly upright (`0°`) for razor-sharp UI text, paired with pure-code studio lighting, fine SVG grain, and behind-the-card occluded typography.
+Every card below was rendered locally by `oil-showcase` from real **Oil Studio** and **DJ UI** captures across all 11 layouts and all 5 pure-code themes (`warm-paper`, `dark-studio`, `cool-gallery`, `wallpaper-stage`, `blueprint-grid`). Detail-reading layouts stay strictly upright (`0°`) for razor-sharp UI text, paired with pure-code studio lighting, fine SVG grain, and behind-the-card occluded typography.
 
 <p align="center">
   <img src="./assets/readme/01-window-callout-studio.webp" width="100%" alt="dark-studio theme window-callout layout showing the Oil Studio macOS editor with upright razor-sharp framing, occluded 01-03 numerals, and glowing coral leader lines">
@@ -31,11 +31,11 @@ Every card below was rendered locally by `oil-showcase` from real **Oil Studio**
   <tr>
     <td width="50%" valign="top">
       <img src="./assets/readme/11-split-compare-cairn.webp" width="100%" alt="cool-gallery theme split-compare layout splitting raw Cairn glacier base plate and live interactive treasury UI at a pixel-aligned 50 percent divider">
-      <br><sub><code>cool-gallery</code> · <code>split-compare</code> · <code>16:9</code> — Pixel-aligned single-frame split (Oil UI · Cairn)</sub>
+      <br><sub><code>cool-gallery</code> · <code>split-compare</code> · <code>16:9</code> — Pixel-aligned single-frame split (DJ UI · Cairn)</sub>
     </td>
     <td width="50%" valign="top">
       <img src="./assets/readme/12-device-pair-aquarelle.webp" width="100%" alt="warm-paper theme device-pair layout pairing upright Aquarelle desktop web capture with an overlapping dark-titanium iOS mobile frame">
-      <br><sub><code>warm-paper</code> · <code>device-pair</code> · <code>16:9</code> — Desktop + mobile responsive pair (Oil UI · Aquarelle)</sub>
+      <br><sub><code>warm-paper</code> · <code>device-pair</code> · <code>16:9</code> — Desktop + mobile responsive pair (DJ UI · Aquarelle)</sub>
     </td>
   </tr>
   <tr>
@@ -55,13 +55,13 @@ Every card below was rendered locally by `oil-showcase` from real **Oil Studio**
     </td>
     <td width="50%" valign="top">
       <img src="./assets/readme/16-blueprint-grid-plinth.webp" width="100%" alt="blueprint-grid theme CAD callout layout framing Plinth on a 40px architectural drafting sheet with registration crosshairs and cobalt orthogonal leader lines">
-      <br><sub><code>blueprint-grid</code> · <code>window-callout</code> (CAD) · <code>16:9</code> — Drafting grid &amp; orthogonal spec leaders (Oil UI · Plinth)</sub>
+      <br><sub><code>blueprint-grid</code> · <code>window-callout</code> (CAD) · <code>16:9</code> — Drafting grid &amp; orthogonal spec leaders (DJ UI · Plinth)</sub>
     </td>
   </tr>
   <tr>
     <td width="50%" valign="top">
       <img src="./assets/readme/02-before-after-cool.webp" width="100%" alt="cool-gallery theme side-by-side before-after layout comparing raw Helixa X-ray specimen art against the live protein folding hero">
-      <br><sub><code>cool-gallery</code> · <code>before-after</code> (side-by-side) · <code>16:9</code> — Asymmetric scale &amp; skylight contrast (Oil UI · Helixa)</sub>
+      <br><sub><code>cool-gallery</code> · <code>before-after</code> (side-by-side) · <code>16:9</code> — Asymmetric scale &amp; skylight contrast (DJ UI · Helixa)</sub>
     </td>
     <td width="50%" valign="top">
       <img src="./assets/readme/03-before-after-stacked.webp" width="100%" alt="dark-studio theme stacked before-after layout comparing Oil Studio 0:32 raw timeline against 0:24 cleaned timeline with optical trim hairline and -7.1s metric">
@@ -81,21 +81,21 @@ Every card below was rendered locally by `oil-showcase` from real **Oil Studio**
   <tr>
     <td width="50%" valign="top">
       <img src="./assets/readme/05-layered-hero-warm.webp" width="100%" alt="warm-paper theme layered-hero layout breaking down Cairn glacial backdrop, live treasury UI, and transparent foreground ice">
-      <br><sub><code>warm-paper</code> · <code>layered-hero</code> · <code>16:9</code> — Three-layer stack &amp; live hero (Oil UI · Cairn)</sub>
+      <br><sub><code>warm-paper</code> · <code>layered-hero</code> · <code>16:9</code> — Three-layer stack &amp; live hero (DJ UI · Cairn)</sub>
     </td>
     <td width="50%" valign="top">
       <img src="./assets/readme/06-layered-bento-warm.webp" width="100%" alt="warm-paper theme layered-bento layout pairing Kova three-layer art direction with six live Oil UI product screens">
-      <br><sub><code>warm-paper</code> · <code>layered-bento</code> · <code>16:9</code> — Layered stack paired with 6-tile Bento (Oil UI)</sub>
+      <br><sub><code>warm-paper</code> · <code>layered-bento</code> · <code>16:9</code> — Layered stack paired with 6-tile Bento (DJ UI)</sub>
     </td>
   </tr>
   <tr>
     <td width="50%" valign="top">
       <img src="./assets/readme/07-section-assembly-warm.webp" width="100%" alt="warm-paper theme section-assembly layout mapping four Kova aerochrome plates cleanly to a full continuous landing page">
-      <br><sub><code>warm-paper</code> · <code>section-assembly</code> · <code>16:9</code> — Ordered plates mapped to full page (Oil UI · Kova)</sub>
+      <br><sub><code>warm-paper</code> · <code>section-assembly</code> · <code>16:9</code> — Ordered plates mapped to full page (DJ UI · Kova)</sub>
     </td>
     <td width="50%" valign="top">
       <img src="./assets/readme/09-gallery-wall-warm.webp" width="100%" alt="warm-paper theme gallery-wall layout presenting four aligned Oil UI landing pages (Plinth, Aquarelle, Atkins, Quicksilver)">
-      <br><sub><code>warm-paper</code> · <code>gallery-wall</code> · <code>16:9</code> — Strictly ordered multi-world wall (Oil UI)</sub>
+      <br><sub><code>warm-paper</code> · <code>gallery-wall</code> · <code>16:9</code> — Strictly ordered multi-world wall (DJ UI)</sub>
     </td>
   </tr>
 </table>
@@ -110,7 +110,7 @@ Vertical ratios reflow horizontal callouts into numbered anchors and stack compa
   <img src="./assets/readme/10b-story-9x16.webp" width="255" alt="warm-paper theme 9:16 vertical before-after story card stacking raw Cairn glacier plate above the live product hero">
 </p>
 <p align="center">
-  <sub>Left: <code>dark-studio</code> · <code>window-callout</code> · <code>3:4</code> (Oil Studio) &nbsp;|&nbsp; Right: <code>warm-paper</code> · <code>before-after</code> · <code>9:16</code> (Oil UI · Cairn)</sub>
+  <sub>Left: <code>dark-studio</code> · <code>window-callout</code> · <code>3:4</code> (Oil Studio) &nbsp;|&nbsp; Right: <code>warm-paper</code> · <code>before-after</code> · <code>9:16</code> (DJ UI · Cairn)</sub>
 </p>
 
 ---

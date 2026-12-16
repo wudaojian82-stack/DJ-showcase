@@ -18,7 +18,7 @@
 
 ## 5 套主题与 11 种内置版式实拍示例
 
-以下展板均由 `oil-showcase` 基于 **Oil Studio** 与 **Oil UI** 真实界面截图在本地直接渲染，完整覆盖 11 种版式（含单点聚光放大镜、居中舞台与工程蓝图标注）与 5 套纯代码主题（`warm-paper`、`dark-studio`、`cool-gallery`、`wallpaper-stage`、`blueprint-grid`）。细读版式默认横平竖直（`0°`）以保持最高清锐度，并统一采用纯代码布光、微颗粒质感与卡片后遮挡雕塑字。
+以下展板均由 `oil-showcase` 基于 **Oil Studio** 与 **DJ UI** 真实界面截图在本地直接渲染，完整覆盖 11 种版式（含单点聚光放大镜、居中舞台与工程蓝图标注）与 5 套纯代码主题（`warm-paper`、`dark-studio`、`cool-gallery`、`wallpaper-stage`、`blueprint-grid`）。细读版式默认横平竖直（`0°`）以保持最高清锐度，并统一采用纯代码布光、微颗粒质感与卡片后遮挡雕塑字。
 
 <p align="center">
   <img src="./assets/readme/01-window-callout-studio.webp" width="100%" alt="dark-studio 主题 window-callout 版式，展示 Oil Studio 桌面剪辑工作台、端正高清画面、卡片后遮挡 01-03 序号与发光虚线标线">
@@ -31,11 +31,11 @@
   <tr>
     <td width="50%" valign="top">
       <img src="./assets/readme/11-split-compare-cairn.webp" width="100%" alt="cool-gallery 主题 split-compare 版式，用发光中轴将 Cairn 原始冰川底图与完整实时界面按像素精确分屏对比">
-      <br><sub><code>cool-gallery</code> · <code>split-compare</code> · <code>16:9</code> — 单画框像素对齐左右分屏对比（Oil UI · Cairn）</sub>
+      <br><sub><code>cool-gallery</code> · <code>split-compare</code> · <code>16:9</code> — 单画框像素对齐左右分屏对比（DJ UI · Cairn）</sub>
     </td>
     <td width="50%" valign="top">
       <img src="./assets/readme/12-device-pair-aquarelle.webp" width="100%" alt="warm-paper 主题 device-pair 版式，同屏展示 Aquarelle 桌面端主窗口与右下角暗钛金属 iOS 手机框">
-      <br><sub><code>warm-paper</code> · <code>device-pair</code> · <code>16:9</code> — 桌面端 + 手机端响应式同屏展示（Oil UI · Aquarelle）</sub>
+      <br><sub><code>warm-paper</code> · <code>device-pair</code> · <code>16:9</code> — 桌面端 + 手机端响应式同屏展示（DJ UI · Aquarelle）</sub>
     </td>
   </tr>
   <tr>
@@ -55,13 +55,13 @@
     </td>
     <td width="50%" valign="top">
       <img src="./assets/readme/16-blueprint-grid-plinth.webp" width="100%" alt="blueprint-grid 主题工程蓝图标注卡，在 40px 制图网格与十字套准标上以钴蓝正交虚线标注解剖 Plinth 空间工作流">
-      <br><sub><code>blueprint-grid</code> · <code>window-callout</code>（工程蓝图）· <code>16:9</code> — 建筑制图网格与正交规格标线（Oil UI · Plinth）</sub>
+      <br><sub><code>blueprint-grid</code> · <code>window-callout</code>（工程蓝图）· <code>16:9</code> — 建筑制图网格与正交规格标线（DJ UI · Plinth）</sub>
     </td>
   </tr>
   <tr>
     <td width="50%" valign="top">
       <img src="./assets/readme/02-before-after-cool.webp" width="100%" alt="cool-gallery 主题左右并排 before-after 版式，对比原始生物荧光 X 光底图与完整的 Helixa 分子计算首屏">
-      <br><sub><code>cool-gallery</code> · <code>before-after</code>（并排）· <code>16:9</code> — 端正尺度与天光反差对比（Oil UI · Helixa）</sub>
+      <br><sub><code>cool-gallery</code> · <code>before-after</code>（并排）· <code>16:9</code> — 端正尺度与天光反差对比（DJ UI · Helixa）</sub>
     </td>
     <td width="50%" valign="top">
       <img src="./assets/readme/03-before-after-stacked.webp" width="100%" alt="dark-studio 主题上下堆叠 before-after 版式，对比 Oil Studio 0:32 原始时间轴与 0:24 精剪时间轴，并配发光光学裁切线与 -7.1s 指标">
@@ -81,21 +81,21 @@
   <tr>
     <td width="50%" valign="top">
       <img src="./assets/readme/05-layered-hero-warm.webp" width="100%" alt="warm-paper 主题 layered-hero 版式，拆解 Cairn 冰川底图、真实界面与透明前景冰层的三层叠加关系">
-      <br><sub><code>warm-paper</code> · <code>layered-hero</code> · <code>16:9</code> — 暖纸三层拆解与实景首屏（Oil UI · Cairn）</sub>
+      <br><sub><code>warm-paper</code> · <code>layered-hero</code> · <code>16:9</code> — 暖纸三层拆解与实景首屏（DJ UI · Cairn）</sub>
     </td>
     <td width="50%" valign="top">
       <img src="./assets/readme/06-layered-bento-warm.webp" width="100%" alt="warm-paper 主题 layered-bento 版式，左侧 Kova 三层结构叠加搭配右侧 6 个 Oil UI 真实产品首屏网格">
-      <br><sub><code>warm-paper</code> · <code>layered-bento</code> · <code>16:9</code> — 左侧分层原理搭配右侧 6 格实景 Bento（Oil UI）</sub>
+      <br><sub><code>warm-paper</code> · <code>layered-bento</code> · <code>16:9</code> — 左侧分层原理搭配右侧 6 格实景 Bento（DJ UI）</sub>
     </td>
   </tr>
   <tr>
     <td width="50%" valign="top">
       <img src="./assets/readme/07-section-assembly-warm.webp" width="100%" alt="warm-paper 主题 section-assembly 版式，用发光虚线将四组规整视觉切片映射到右侧完整 Kova 落地页">
-      <br><sub><code>warm-paper</code> · <code>section-assembly</code> · <code>16:9</code> — 规整页面切片连线拆解（Oil UI · Kova）</sub>
+      <br><sub><code>warm-paper</code> · <code>section-assembly</code> · <code>16:9</code> — 规整页面切片连线拆解（DJ UI · Kova）</sub>
     </td>
     <td width="50%" valign="top">
       <img src="./assets/readme/09-gallery-wall-warm.webp" width="100%" alt="warm-paper 主题 gallery-wall 版式，规整对齐陈列 Plinth、Aquarelle、Atkins、Quicksilver 四套 Oil UI 落地页">
-      <br><sub><code>warm-paper</code> · <code>gallery-wall</code> · <code>16:9</code> — 严格规整对齐的多屏画廊墙（Oil UI）</sub>
+      <br><sub><code>warm-paper</code> · <code>gallery-wall</code> · <code>16:9</code> — 严格规整对齐的多屏画廊墙（DJ UI）</sub>
     </td>
   </tr>
 </table>
@@ -110,7 +110,7 @@
   <img src="./assets/readme/10b-story-9x16.webp" width="255" alt="warm-paper 主题 9:16 竖屏 before-after 卡片，上下对比 Cairn 原始冰川底图与完整落地页">
 </p>
 <p align="center">
-  <sub>左：<code>dark-studio</code> · <code>window-callout</code> · <code>3:4</code>（Oil Studio） &nbsp;|&nbsp; 右：<code>warm-paper</code> · <code>before-after</code> · <code>9:16</code>（Oil UI · Cairn）</sub>
+  <sub>左：<code>dark-studio</code> · <code>window-callout</code> · <code>3:4</code>（Oil Studio） &nbsp;|&nbsp; 右：<code>warm-paper</code> · <code>before-after</code> · <code>9:16</code>（DJ UI · Cairn）</sub>
 </p>
 
 ---
